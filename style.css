@@ -1,0 +1,6 @@
+ h1 {font-size: 500;
+    color:rgb(35, 95, 8);
+}
+h1 {border-style: double;
+    border-color: black;
+border-radius: 6px;}
